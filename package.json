@@ -1,0 +1,16 @@
+{
+  "name": "cinema-ticket",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "motion": "^15.0.3",
+    "three": "0.181.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "vite": "^7"
+  }
+}

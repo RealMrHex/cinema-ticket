@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.claude/
+
+# Build output (npm run build). It embeds the fonts, so it is never committed.
+Loge-Flow.html
+
+# Licensed display fonts: not redistributable. Put your own copies here;
+# without them the build falls back to Vazirmatn (fonts/vazirmatn, OFL).
+fonts/Ravi-VF.woff2
+fonts/Pinar-VF.woff2
