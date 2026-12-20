@@ -7,7 +7,8 @@
 
 <img src="docs/demo.webp" width="300" alt="The booking flow on an iPhone: choose a film and showtime, pick seats in the 3D hall, add food, review, pay and get the ticket">
 
-[Full-quality demo video (MP4)](docs/demo.mp4)
+**[▶ Try it live](https://realmrhex.github.io/cinema-ticket/)** · [Full-quality demo video (MP4)](docs/demo.mp4)<br>
+<sub>Best on a phone. The live build uses the free Vazirmatn font and shows film titles instead of posters on the cinema screen.</sub>
 
 </div>
 
